@@ -305,10 +305,10 @@ export default function Profile() {
   ];
 
   const menuItems = [
-    { label: 'My Properties', icon: 'home-outline', action: () => Alert.alert('My Properties', 'Navigate to properties list') },
-    { label: 'Saved Properties', icon: 'heart-outline', action: () => Alert.alert('Saved Properties', 'Navigate to favorites') },
-    { label: 'Messages', icon: 'chatbubble-outline', action: () => Alert.alert('Messages', 'Navigate to messages') },
-    { label: 'Transaction History', icon: 'receipt-outline', action: () => Alert.alert('Transactions', 'View transaction history') },
+    { label: 'My Properties', icon: 'home-outline', action: () => router.push('/profile/my-properties') },
+    { label: 'Saved Properties', icon: 'heart-outline', action: () => router.push('/profile/saved-properties') },
+    { label: 'Top Up Balance', icon: 'add-circle-outline', action: () => router.push('/profile/top-up') },
+    { label: 'Transaction History', icon: 'receipt-outline', action: () => router.push('/profile/transaction-history') },
     { label: 'Verification', icon: 'shield-checkmark-outline', action: () => Alert.alert('Verification', 'Manage verification status') },
   ];
 
