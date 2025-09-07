@@ -368,6 +368,25 @@ export default function Profile() {
           ))}
         </View>
 
+        {/* Balance Card */}
+        <View style={styles.balanceCard}>
+          <View style={styles.balanceHeader}>
+            <View style={styles.balanceLeft}>
+              <Ionicons name="wallet" size={24} color="#6B46C1" />
+              <Text style={styles.balanceLabel}>Account Balance</Text>
+            </View>
+            <TouchableOpacity 
+              style={styles.topUpButton}
+              onPress={() => router.push('/profile/top-up')}
+            >
+              <Ionicons name="add" size={16} color="#FFFFFF" />
+              <Text style={styles.topUpButtonText}>Top Up</Text>
+            </TouchableOpacity>
+          </View>
+          <Text style={styles.balanceAmount}>${user.balance.toLocaleString()}</Text>
+          <Text style={styles.balanceSubtext}>Available for VIP upgrades and services</Text>
+        </View>
+
         {/* Menu Items */}
         <View style={styles.menuContainer}>
           {menuItems.map((item, index) => (
