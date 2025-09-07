@@ -179,6 +179,10 @@ export default function Index() {
     );
   };
 
+  const handleProfilePress = () => {
+    router.push('/profile');
+  };
+
   const filteredProperties = properties.filter(property =>
     property.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
     property.location.toLowerCase().includes(searchQuery.toLowerCase())
@@ -246,7 +250,7 @@ export default function Index() {
           <Ionicons name="chatbubble-outline" size={24} color="#999" />
           <Text style={styles.navText}>Message</Text>
         </TouchableOpacity>
-        <TouchableOpacity style={styles.navItem}>
+        <TouchableOpacity style={styles.navItem} onPress={handleProfilePress}>
           <Ionicons name="person-outline" size={24} color="#999" />
           <Text style={styles.navText}>Profile</Text>
         </TouchableOpacity>

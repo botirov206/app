@@ -21,6 +21,15 @@ export default function RootLayout() {
             animation: 'slide_from_right'
           }} 
         />
+        <Stack.Screen 
+          name="profile" 
+          options={{ 
+            headerShown: false,
+            title: 'Profile',
+            presentation: 'card',
+            animation: 'slide_from_right'
+          }} 
+        />
       </Stack>
     </GestureHandlerRootView>
   );
