@@ -28,6 +28,7 @@ const mockUser = {
   propertiesSold: 8,
   isVerified: true,
   isPremium: true,
+  balance: 1250, // Account balance
 };
 
 interface SettingsModalProps {
